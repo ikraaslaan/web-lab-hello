@@ -1,16 +1,35 @@
 /* src/styles/tokens.css */
 :root {
-  /* Renkler */
-  --primary-color: #2563eb;
-  --secondary-color: #64748b;
-  --bg-color: #f8fafc;
-  --text-color: #1e293b;
+  /* Renkler (Toz Pembe & Beyaz Teması) */
+  --primary-color: #d89fa9; /* Toz pembe ana renk */
+  --primary-light: #fae8eb; /* Açık toz pembe arka plan vurguları */
+  --primary-dark: #b56c78; /* Metin ve derinlik için koyu pembe */
+  --secondary-color: #ffffff; /* İkincil yüzey */
+  --bg-color: #fcf9fa; /* Çok hafif pembemsi beyaz genel arkaplan */
+  --surface-color: #ffffff; /* Beyaz kartlar */
+  
+  --text-main: #5a4b4d; /* Kahverengi/Pembe karışımı dengeli koyu metin */
+  --text-muted: #968588; /* Soluk metin */
+  --border-color: #f0e1e3; /* Yumuşak kenarlıklar */
   
   /* Boşluklar (Spacing) */
+  --space-xs: 0.25rem;
   --space-sm: 0.5rem;
   --space-md: 1rem;
   --space-lg: 2rem;
+  --space-xl: 3rem;
   
   /* Köşe Yuvarlama */
-  --radius-md: 8px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  
+  /* Gölgeler */
+  --shadow-sm: 0 4px 10px rgba(216, 159, 169, 0.08);
+  --shadow-md: 0 10px 25px rgba(216, 159, 169, 0.12);
+  --shadow-lg: 0 20px 40px rgba(216, 159, 169, 0.18);
+  
+  /* Animasyonlar */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
